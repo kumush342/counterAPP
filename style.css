@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 3000px;
+    height: 5000px;
+    box-sizing: 0 0 32px rgba(0, 0, 0, 0.007), 0px -6px rgba(0, 0, 0, 0.097);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: sans-serif;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+.counter-card {
+    background: white;
+    font-family: monospace;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    width: 200px;
+    text-align: center;
+}
+
+.counter-display {
+    background: linear-gradient(135deg, #f9ed69, #c4fb6d);
+    color: #111;
+    font-size: 48px;
+    padding: 40px 0;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+}
+
+.btns {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.btns {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    background-color: rgba(243, 243, 243, 0.473);
+    border: none;
+
+    font-size: 32px;
+    font-family: monospace;
+}
+
+.btns button:nth-child(1) {
+    color: red;
+}
+
+.btns button:nth-child(2) {
+    color: green;
+}
